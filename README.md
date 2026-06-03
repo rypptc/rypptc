@@ -2,7 +2,7 @@
 
 Python backend developer based in Alicante, Spain.
 
-I build with Django, DRF and Wagtail — mostly things that actually ship.
+I build with Django, DRF and Wagtail.
 
 **Currently building:**
 - **Ekoe** — a language learning app powered by real video content
